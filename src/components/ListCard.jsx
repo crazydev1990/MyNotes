@@ -45,6 +45,7 @@
 import React, { useEffect, useState } from 'react'
 import Card from './Card'
 import Spinner1 from './Spinner'
+import Shoes from '../ads/Shoes'
 
 const ListCard = () => {
 
@@ -76,7 +77,9 @@ const ListCard = () => {
 
     return (
         <>
-   
+            <div className="ads">
+                <Shoes />
+            </div>
             <div className="container">
                 <div className="row text-center">
                     <div className="col">
