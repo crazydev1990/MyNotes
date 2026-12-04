@@ -1,5 +1,6 @@
 import React from 'react'
 import { useNavigate } from 'react-router-dom'
+import { NavLink } from 'react-router-dom'
 const Navbar = () => {
 
     const navigate = useNavigate()
@@ -33,6 +34,10 @@ const Navbar = () => {
                         <sup>{count.length}</sup>
                     </span>
                 </div>
+
+                <NavLink to="/login" className="btn btn-primary">
+                    <button>Login</button>
+                </NavLink>
             </div>
         </>
     )

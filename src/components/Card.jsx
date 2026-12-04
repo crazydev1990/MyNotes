@@ -32,7 +32,6 @@ const Card = (props) => {
 
     return (
         <>
-            <h1>ldfsdfsd</h1>
             <div className="bg-neutral-primary-soft block max-w-sm border border-default rounded-base shadow-xs">
                 <a href="#">
                     <img className="rounded-t-base" src={thumbnail} alt="" />

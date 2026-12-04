@@ -77,9 +77,7 @@ const ListCard = () => {
 
     return (
         <>
-            <div className="ads">
-                <Shoes />
-            </div>
+
             <div className="container">
                 <div className="row text-center">
                     <div className="col">
@@ -115,3 +113,8 @@ const ListCard = () => {
 }
 
 export default ListCard
+
+
+// http://127.0.0.1/:3433/create
+
+// https://jsonplaceholder.typicode.com/users
