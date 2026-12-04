@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 16, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/ADMIN/Desktop/pankaj%20all%20data/jsy/demo/ml/Nextjs/my-app/app/about/page.jsx"],"sourcesContent":["import React from 'react'\r\n\r\nconst About = () => {\r\n    console.log(\"js\");\r\n    return (\r\n        <h2 style={{ backgroundColor: \"red\", color: \"white\" }}>About</h2>\r\n    )\r\n}\r\n\r\nexport default About"],"names":["About","console","log","style","backgroundColor","color"],"mappings":";;;;;AAAA;;;AAEA,MAAMA,QAAQ;IACVC,QAAQC,GAAG,CAAC;IACZ,qBACI,2QAAC;QAAGC,OAAO;YAAEC,iBAAiB;YAAOC,OAAO;QAAQ;kBAAG;;;;;;AAE/D;uCAEeL"}},
-    {"offset": {"line": 50, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/ADMIN/Desktop/pankaj%20all%20data/jsy/demo/ml/Nextjs/my-app/app/favicon.ico.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,gKAAG;IAAEC,OAAO;IAAIC,QAAQ;AAAG"}}]
-}
