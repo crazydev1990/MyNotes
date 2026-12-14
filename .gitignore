@@ -1,0 +1,12 @@
+node_modules/
+**/node_modules/
+build/
+dist/
+**/dist/
+.env
+*.zip
+*.rar
+**/.git-backup/
+**/.tmp.driveupload/
+Guide/test-safety-backup/
+Guide/TutorGuide-local-backup/
